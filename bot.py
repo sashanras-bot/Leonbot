@@ -4,7 +4,7 @@ from telegram.ext import ApplicationBuilder, CommandHandler, MessageHandler, fil
 from openai import AsyncOpenAI
 
 # ====== 配置区 ======
-TELEGRAM_TOKEN = os.getenv("TELEGRAM_TOKEN", "把你的bot token填这里")
+TELEGRAM_TOKEN = os.getenv("TELEGRAM_TOKEN", "9062860988:AAG0FnhmisKViklsbMym9-zvyYsk0YOgOf8")
 OPENAI_API_KEY = os.getenv("OPENAI_API_KEY", "把你的API key填这里")
 OPENAI_BASE_URL = os.getenv("OPENAI_BASE_URL", "https://api.openai.com/v1")  # 可换成DeepSeek/OpenRouter地址
 MODEL = os.getenv("AI_MODEL", "gpt-4o-mini")
